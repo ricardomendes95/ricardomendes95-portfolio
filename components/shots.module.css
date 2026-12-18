@@ -1,0 +1,56 @@
+.box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.cover {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.section {
+  overflow: hidden;
+}
+
+.strip {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 4px 0 16px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+}
+
+.item {
+  position: relative;
+  flex: none;
+  height: 440px;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.link {
+  display: block;
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--line, rgba(128, 128, 128, 0.3));
+  border-radius: 12px;
+}
+
+.img {
+  object-fit: cover;
+  object-position: top center;
+}
+
+@media (max-width: 640px) {
+  .item {
+    height: 360px;
+  }
+}

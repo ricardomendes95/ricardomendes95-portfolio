@@ -30,6 +30,8 @@ export type Profile = {
 
 export type ProjectKind = "desktop" | "android" | "web" | "local" | "cli" | "vscode";
 
+export type Screenshot = { src: string; alt: string; width: number; height: number };
+
 export type Project = {
   slug: string;
   name: string;
@@ -45,7 +47,7 @@ export type Project = {
   featured: boolean;
   order: number;
   downloads: boolean;
-  screenshots: string[];
+  screenshots: Screenshot[];
   /** Regex: só os assets que casarem entram (null = todos). */
   asset_include: string | null;
   /** Regex: assets internos que não aparecem (ex.: audio-engine-*.exe). */

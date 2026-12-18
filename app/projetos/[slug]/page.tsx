@@ -7,6 +7,7 @@ import { Arrow, Footer, JsonLd, Nav } from "@/components/chrome";
 import { Icon } from "@/components/icon";
 import { Term } from "@/components/term";
 import { DownloadRow } from "@/components/downloads";
+import { ShotGallery } from "@/components/shots";
 
 export const revalidate = 3600;
 export const dynamicParams = false;
@@ -145,6 +146,8 @@ export default async function ProjectPage({ params }: Props) {
             </div>
           </div>
         </section>
+
+        {p.screenshots.length ? <ShotGallery shots={p.screenshots} name={p.name} /> : null}
 
         <section className="section" id="baixar" aria-labelledby="baixar-h">
           <div className="wrap">

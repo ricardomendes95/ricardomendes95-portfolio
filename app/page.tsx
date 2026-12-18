@@ -16,6 +16,7 @@ import { PLATFORM_LABEL, getReleases } from "@/lib/releases";
 import { Arrow, Footer, JsonLd, MAIN_ACTION, Nav } from "@/components/chrome";
 import { Icon, iconForStack } from "@/components/icon";
 import { ProjectMock } from "@/components/mocks";
+import { ProjectCover } from "@/components/shots";
 import { DownloadRow } from "@/components/downloads";
 
 export const revalidate = 3600;
@@ -247,7 +248,7 @@ export default async function Home() {
               </h2>
             </div>
             <div className="grid proj-grid">
-              {featuredProjects.slice(0, 8).map((p) => (
+              {featuredProjects.map((p) => (
                 <ProjectCard key={p.slug} project={p} />
               ))}
             </div>
@@ -413,11 +414,15 @@ function ProjectCard({ project: p }: { project: Project }) {
         <Icon name={p.icons[0]} size={32} label="" />
       </span>
       <div className="panel">
-        <div className="stage">
-          <div className={`proj-place ${PLACE[p.slug] ?? "at-corner"}`}>
-            <ProjectMock project={p} />
+        {p.screenshots[0] ? (
+          <ProjectCover shot={p.screenshots[0]} />
+        ) : (
+          <div className="stage">
+            <div className={`proj-place ${PLACE[p.slug] ?? "at-corner"}`}>
+              <ProjectMock project={p} />
+            </div>
           </div>
-        </div>
+        )}
       </div>
       <h3 className="t-card proj-card__title">
         <span>{p.name}</span>

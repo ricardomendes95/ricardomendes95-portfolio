@@ -63,7 +63,98 @@
       ],
       "command": "fornogest pdv --caixa 1",
       "order": 2,
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/projetos/fornogest/painel-inicial.webp",
+          "alt": "Painel inicial do FornoGest com acesso rápido, vendas do dia, contas a receber e situação do caixa",
+          "width": 1568,
+          "height": 745
+        },
+        {
+          "src": "/projetos/fornogest/pdv.webp",
+          "alt": "Tela do PDV do FornoGest com o carrinho, o pagamento e o botão de finalizar venda",
+          "width": 1568,
+          "height": 745
+        },
+        {
+          "src": "/projetos/fornogest/receita.webp",
+          "alt": "Receita de bolo no FornoGest com modo de preparo, custo estimado e lista de ingredientes",
+          "width": 1568,
+          "height": 745
+        },
+        {
+          "src": "/projetos/fornogest/ordem-de-producao.webp",
+          "alt": "Ordem de produção concluída no FornoGest com custo total, custo unitário e insumos consumidos",
+          "width": 1568,
+          "height": 745
+        },
+        {
+          "src": "/projetos/fornogest/relatorio-de-producao.webp",
+          "alt": "Relatório de produção do FornoGest com total produzido, custo de produção e ingredientes mais consumidos",
+          "width": 1568,
+          "height": 745
+        }
+      ],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "diagnostico-pc",
+      "name": "Diagnóstico PC",
+      "repo": "diagnostico-pc",
+      "download_repo": "diagnostico-pc",
+      "kind": "desktop",
+      "featured": true,
+      "downloads": true,
+      "tagline_pt": "Diagnóstico e reparo de PC com Windows, num único .exe.",
+      "description_pt": "App Windows de diagnóstico com interface web embutida num único .exe: coleta hardware, drivers, navegadores, Windows Defender, telas azuis (BSOD) e memória, e aplica correções guiadas. É a ferramenta que mais uso no dia a dia de suporte.",
+      "highlights_pt": [
+        "Laudo único que aponta se o problema é de hardware ou de software.",
+        "Leitura de drivers, Windows Defender, navegadores, telas azuis (BSOD) e memória.",
+        "Correções guiadas: limpeza de caches, reparo do Windows e reset de rede."
+      ],
+      "stack": [
+        "Windows",
+        "Interface web embutida",
+        "Executável único"
+      ],
+      "icons": [
+        "windows"
+      ],
+      "command": "diagnostico-pc --laudo",
+      "order": 3,
+      "screenshots": [
+        {
+          "src": "/projetos/diagnostico-pc/laudo.webp",
+          "alt": "Laudo completo do Diagnóstico PC com pontos de atenção, armazenamento, sensores, bateria e estabilidade do computador",
+          "width": 1152,
+          "height": 3873
+        },
+        {
+          "src": "/projetos/diagnostico-pc/limpeza.webp",
+          "alt": "Aba Limpeza do Diagnóstico PC listando arquivos temporários e caches com o espaço que será liberado",
+          "width": 1262,
+          "height": 1021
+        },
+        {
+          "src": "/projetos/diagnostico-pc/rede.webp",
+          "alt": "Aba Rede do Diagnóstico PC testando a conexão em camadas, da placa de rede ao HTTPS",
+          "width": 1152,
+          "height": 983
+        },
+        {
+          "src": "/projetos/diagnostico-pc/sistema.webp",
+          "alt": "Aba Sistema do Diagnóstico PC com licença do Windows, BitLocker, telas azuis e backup de drivers",
+          "width": 1152,
+          "height": 949
+        },
+        {
+          "src": "/projetos/diagnostico-pc/ferramentas.webp",
+          "alt": "Aba Ferramentas do Diagnóstico PC com reparos do Windows, ferramentas embutidas e atalhos",
+          "width": 1152,
+          "height": 1930
+        }
+      ],
       "asset_include": null,
       "asset_exclude": null
     },
@@ -94,8 +185,21 @@
         "windows"
       ],
       "command": "mesa --mic-virtual on --ruido ia",
-      "order": 3,
-      "screenshots": [],
+      "order": 4,
+      "screenshots": [
+        {
+          "src": "/projetos/mesa-de-audio-virtual/mixer.webp",
+          "alt": "Mesa de Áudio Virtual com três canais de microfone, faders de ganho, mute, redução de ruído e o canal do microfone virtual",
+          "width": 1275,
+          "height": 1026
+        },
+        {
+          "src": "/projetos/mesa-de-audio-virtual/equalizador.webp",
+          "alt": "Editor de equalizador da Mesa de Áudio Virtual com curva de quatro bandas e analisador de espectro em tempo real",
+          "width": 1279,
+          "height": 1033
+        }
+      ],
       "asset_include": "^mesa-de-audio-virtual-.*-windows-x64\\.zip$",
       "asset_exclude": "^audio-engine-"
     },
@@ -124,8 +228,15 @@
         "windows"
       ],
       "command": "transcrever reuniao.mp4 --idioma pt",
-      "order": 4,
-      "screenshots": [],
+      "order": 5,
+      "screenshots": [
+        {
+          "src": "/projetos/transcritor/inicio.webp",
+          "alt": "Transcritor de áudio e vídeo com área para arrastar arquivos, escolha de modelo e dispositivo e botão Transcrever",
+          "width": 1116,
+          "height": 792
+        }
+      ],
       "asset_include": null,
       "asset_exclude": null
     },
@@ -157,8 +268,21 @@
         "sqlite"
       ],
       "command": "caiu-ai --testar-agora",
-      "order": 5,
-      "screenshots": [],
+      "order": 6,
+      "screenshots": [
+        {
+          "src": "/projetos/caiu-ai/dashboard.webp",
+          "alt": "Painel do Caiu aí com download, upload, ping e jitter, comparação com o plano contratado e gráfico de oscilação do dia",
+          "width": 1273,
+          "height": 1023
+        },
+        {
+          "src": "/projetos/caiu-ai/graficos.webp",
+          "alt": "Tela de gráficos do Caiu aí com velocidade ao longo da semana e mapa de calor por hora e dia da semana",
+          "width": 1268,
+          "height": 1020
+        }
+      ],
       "asset_include": null,
       "asset_exclude": null
     },
@@ -187,8 +311,21 @@
         "android"
       ],
       "command": "\"gastei 32 reais no mercado\"",
-      "order": 6,
-      "screenshots": [],
+      "order": 7,
+      "screenshots": [
+        {
+          "src": "/projetos/financas-por-voz/inicio.webp",
+          "alt": "Tela inicial do Finanças por Voz no Android com saldo total, lançamentos pendentes do banco e últimos lançamentos",
+          "width": 1080,
+          "height": 2340
+        },
+        {
+          "src": "/projetos/financas-por-voz/categorias.webp",
+          "alt": "Tela de categorias do Finanças por Voz com o gasto do mês por categoria e a comparação com a média",
+          "width": 1080,
+          "height": 2340
+        }
+      ],
       "asset_include": null,
       "asset_exclude": null
     },
@@ -220,7 +357,7 @@
         "sqlite"
       ],
       "command": "rotalog iniciar --modo moto",
-      "order": 7,
+      "order": 8,
       "screenshots": [],
       "asset_include": null,
       "asset_exclude": null
@@ -251,7 +388,7 @@
         "claude"
       ],
       "command": "ccr serve --addr :7681",
-      "order": 8,
+      "order": 9,
       "screenshots": [],
       "asset_include": null,
       "asset_exclude": null
@@ -283,14 +420,52 @@
         "supabase"
       ],
       "command": "",
-      "order": 9,
-      "screenshots": [],
+      "order": 10,
+      "screenshots": [
+        {
+          "src": "/projetos/event-remir/eventos-desktop.webp",
+          "alt": "Página de eventos do site da Igreja Remir com o cartão do Seminário Batalha Espiritual, data, local e vagas",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projetos/event-remir/evento-desktop.webp",
+          "alt": "Página do Seminário Batalha Espiritual no site da Igreja Remir, com o cartaz do evento e o botão de inscrição",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projetos/event-remir/inicio-desktop.webp",
+          "alt": "Página inicial do site da Igreja Remir com os horários dos cultos e a Palavra de Vida",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projetos/event-remir/evento-celular.webp",
+          "alt": "Página do Seminário Batalha Espiritual no celular, com o cartaz do evento e a descrição",
+          "width": 390,
+          "height": 844
+        },
+        {
+          "src": "/projetos/event-remir/inicio-celular.webp",
+          "alt": "Página inicial do site da Igreja Remir no celular",
+          "width": 390,
+          "height": 844
+        }
+      ],
       "asset_include": null,
       "asset_exclude": null
     },
     {
       "featured": false,
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/projetos/telegram-downloader/download-e-envio.webp",
+          "alt": "Telegram Downloader baixando mídias de um grupo, com barra de progresso, conexão com o Google Fotos e envio para um álbum",
+          "width": 1269,
+          "height": 1024
+        }
+      ],
       "asset_include": "\\.exe$",
       "asset_exclude": null,
       "slug": "telegram-downloader",
@@ -317,7 +492,7 @@
         "windows"
       ],
       "command": "",
-      "order": 10
+      "order": 11
     },
     {
       "featured": false,
@@ -349,7 +524,7 @@
         "claude"
       ],
       "command": "",
-      "order": 11
+      "order": 12
     },
     {
       "slug": "branch-diff-review",
@@ -374,7 +549,7 @@
         "visual-studio-code"
       ],
       "command": "",
-      "order": 12,
+      "order": 13,
       "screenshots": [],
       "asset_include": null,
       "asset_exclude": null
@@ -405,7 +580,7 @@
         "supabase"
       ],
       "command": "",
-      "order": 13,
+      "order": 14,
       "screenshots": [],
       "asset_include": null,
       "asset_exclude": null
@@ -436,8 +611,21 @@
         "firebase"
       ],
       "command": "",
-      "order": 14,
-      "screenshots": [],
+      "order": 15,
+      "screenshots": [
+        {
+          "src": "/projetos/rifas/painel-admin.webp",
+          "alt": "Painel do organizador de rifas com progresso das vendas, valores arrecadados e grade de números livres, pendentes e pagos",
+          "width": 1049,
+          "height": 1230
+        },
+        {
+          "src": "/projetos/rifas/pagina-publica.webp",
+          "alt": "Página pública da rifa com a foto do prêmio, regras de participação e a grade para escolher os números",
+          "width": 1049,
+          "height": 1664
+        }
+      ],
       "asset_include": null,
       "asset_exclude": null
     },
@@ -467,7 +655,7 @@
         "prisma"
       ],
       "command": "",
-      "order": 15,
+      "order": 16,
       "screenshots": [],
       "asset_include": null,
       "asset_exclude": null
@@ -497,7 +685,7 @@
         "windows"
       ],
       "command": "",
-      "order": 16,
+      "order": 17,
       "screenshots": [],
       "asset_include": null,
       "asset_exclude": null
