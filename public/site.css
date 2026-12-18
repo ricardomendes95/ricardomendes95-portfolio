@@ -247,3 +247,22 @@ h1, h2 { text-wrap: balance; }
 .dl-win__bar { display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 14px; border-bottom: 1px solid var(--line); font: 400 13px/1 var(--font-mono); color: var(--muted); }
 .dl-win .dl-list { padding: var(--s-4); }
 .proj-desc { margin: 0; color: var(--ink); max-width: 62ch; }
+
+/* ---------- Entrada do herói: CSS puro, sem JS e sem esconder o texto ----------
+   O h1 e o lead (o elemento de LCP) são pintados visíveis no primeiro quadro e só sobem um pouco; os botões,
+   a linha de prova e a trilha aparecem em seguida, 60ms entre si; a janela assenta de .98. Como o layout marca
+   m-enter-done no primeiro script, o motion.js do kit não mexe no herói. Com movimento reduzido nada se move. */
+@keyframes hero-rise { from { transform: translateY(var(--hero-rise, .28em)); } }
+@keyframes hero-fade { from { opacity: 0; transform: translateY(12px); } }
+@keyframes hero-settle { from { scale: .98; } }
+@media screen and (prefers-reduced-motion: no-preference) {
+  html:not([data-motion="off"]) .hero[data-enter]:not([data-enter="off"]) {
+    & h1 { animation: hero-rise 700ms var(--m-ease-enter) 40ms backwards; }
+    & :is(.hero__lead, .t-lead) { --hero-rise: 14px; animation: hero-rise 640ms var(--m-ease-enter) 120ms backwards; }
+    & .crumbs { animation: hero-fade 520ms var(--m-ease-enter) backwards; }
+    & .btn-row > :nth-child(1) { animation: hero-fade 520ms var(--m-ease-enter) 260ms backwards; }
+    & .btn-row > :nth-child(2) { animation: hero-fade 520ms var(--m-ease-enter) 320ms backwards; }
+    & .hero__proof { animation: hero-fade 520ms var(--m-ease-enter) 380ms backwards; }
+    & :is(.hero__art, .hero-visual) { animation: hero-settle 900ms var(--m-ease-enter) backwards; }
+  }
+}
