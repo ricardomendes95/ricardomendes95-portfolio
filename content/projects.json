@@ -368,7 +368,7 @@
       "repo": "ccremote",
       "download_repo": "ccremote",
       "kind": "cli",
-      "featured": true,
+      "featured": false,
       "downloads": true,
       "tagline_pt": "As sessões do Claude Code do PC espelhadas no celular.",
       "description_pt": "Ferramenta em Go que espelha no celular, num PWA com terminal ao vivo, as sessões do Claude Code abertas no PC, juntando várias contas. O acesso passa pelo Tailscale e pede login.",
