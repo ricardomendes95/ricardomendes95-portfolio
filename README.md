@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ricardomendes95-portfolio
 
-## Getting Started
+Portfólio e currículo de Ricardo Mendes (GitHub [ricardomendes95](https://github.com/ricardomendes95)): projetos, experiência e downloads dos apps lidos dos releases do GitHub.
 
-First, run the development server:
+## Stack
+
+- Next.js (App Router) + TypeScript, ISR de 1 hora (`revalidate = 3600`) para os releases.
+- Kit de design em `public/assets` (arquivos copiados sem edição; não altere) e o CSS da página em `public/site.css`.
+- Tailwind v4 com o prefixo `tw:` (para não colidir com as classes do kit).
+- Fontes com `next/font` (Host Grotesk e JetBrains Mono).
+
+## Conteúdo
+
+- `content/profile.json`: dados do currículo.
+- `content/projects.json`: projetos, ordem, destaque e regras de download (`download_repo`, `asset_include`, `asset_exclude`).
+- `lib/releases.ts`: lê `releases/latest` na API do GitHub e agrupa os arquivos por plataforma.
+
+## Variáveis de ambiente
+
+- `GITHUB_TOKEN` (opcional): aumenta o limite da API do GitHub no build e na revalidação.
+- `GOOGLE_SITE_VERIFICATION`: código do Google Search Console (vira a meta `google-site-verification`).
+
+## Comandos
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev        # desenvolvimento
+npm run build      # build de produção
+npm run start      # servidor de produção
+npm run indexnow   # depois do deploy: envia as URLs do sitemap ao IndexNow
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## SEO
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Metadados por página, Open Graph gerado, JSON-LD (Person, WebSite, ProfilePage, SoftwareApplication, BreadcrumbList), `sitemap.xml`, `robots.txt`, manifest e chave do IndexNow em `public/`. Relatórios do Lighthouse em `docs/lighthouse/`.

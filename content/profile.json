@@ -1,0 +1,251 @@
+{
+  "name": "Ricardo Mendes",
+  "headline_pt": "Engenheiro de Software Sênior · Full Stack | React · Next.js · Node.js · NestJS · TypeScript | IA aplicada (LLMs e agentes)",
+  "headline_en": "Senior Software Engineer · Full Stack | React · Next.js · Node.js · NestJS · TypeScript | Applied AI (LLMs and agents)",
+  "location": "Caruaru, PE",
+  "summary_pt": "Sou engenheiro de software full stack com mais de 8 anos entregando produto de ponta a ponta, do requisito ao deploy. Já trabalhei em saúde, educação, RH e varejo, em sistemas de escala real, como uma rede com mais de 530 clínicas e uma plataforma com cerca de 30 mil novos cadastros por mês. No dia a dia uso IA aplicada: agentes, tool calling com a API da Anthropic e um fluxo próprio de agentes para testes, evidências e code review. Também construo produtos próprios, de ERP a PWA, e mentoro desenvolvedores júnior e pleno.",
+  "linkedin_url": "https://www.linkedin.com/in/ricardo-mendes95",
+  "github_url": "https://github.com/ricardomendes95",
+  "experience": [
+    {
+      "company": "TODOS Empreendimentos (grupo Cartão de TODOS)",
+      "role": "Engenheiro de Software Sênior, Full Stack",
+      "start": "2025-11",
+      "end": null,
+      "location": "Remoto",
+      "highlights_pt": [
+        "AmorSaúde (rede com 530+ clínicas): back-end em NestJS + TypeORM sobre Oracle, com regras financeiras de agendamento, check-in, contas a receber e pagamento online com adquirente de cartão.",
+        "Front-end em Angular 17 (Standalone, Signals, NGXS): estorno online de recebimentos, módulo de Propostas v2 com combos de procedimentos e eventos de produto no Mixpanel.",
+        "Elevei a cobertura de testes do Contas a Receber de 22% para 70% das funções.",
+        "Criei um fluxo próprio com agentes de IA que lê o card do Jira, monta o guia de testes, testa no navegador gravando evidências e faz code review antes do PR."
+      ],
+      "stack": [
+        "Angular",
+        "NestJS",
+        "TypeORM",
+        "Oracle",
+        "Next.js",
+        "Keycloak",
+        "React Query",
+        "Claude Code"
+      ]
+    },
+    {
+      "company": "Ego Eimi LLC",
+      "role": "Software Engineer (Go, React, IA)",
+      "start": "2026-10",
+      "end": "2026-11",
+      "location": "Remoto · equipe distribuída Brasil–Indonésia",
+      "type": "contrato",
+      "highlights_pt": [
+        "APIs em Go com arquitetura hexagonal e MongoDB para uma plataforma de RH (HCMS) de um grande grupo empresarial da Ásia: autoatendimento, férias, correção de presença, troca de turno e aprovações.",
+        "Ferramentas de um assistente de IA integrado à API da Anthropic, com escopo por papel, trilha de auditoria e proteção de dados pessoais.",
+        "Segurança: RBAC, mascaramento de campos e validação de audience em JWT.",
+        "RFCs e testes unitários, de integração, ponta a ponta e fuzz; análise de qualidade com SonarQube."
+      ],
+      "stack": [
+        "Go",
+        "MongoDB",
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Anthropic API",
+        "SonarQube"
+      ]
+    },
+    {
+      "company": "Sambatech",
+      "role": "Desenvolvedor Full Stack",
+      "start": "2022-08",
+      "end": "2025-10",
+      "location": "Remoto",
+      "highlights_pt": [
+        "Sebrae Play (educação, cerca de 30 mil novos cadastros por mês): Next.js (SSR/SSG, API Routes), React e TypeScript.",
+        "Integração do Zoom Meeting SDK para salas ao vivo, chat em tempo real com Socket.io e busca com MeiliSearch.",
+        "Autenticação Keycloak/JWT; back-end em Node.js, Express, TypeORM e PostgreSQL; testes com Jest; Docker e CI/CD em múltiplos ambientes."
+      ],
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Socket.io",
+        "Docker"
+      ]
+    },
+    {
+      "company": "COMEIA",
+      "role": "Desenvolvedor Web Full Stack",
+      "start": "2021-11",
+      "end": "2022-08",
+      "location": "",
+      "highlights_pt": [
+        "Aplicações web em PHP (Yii2), da coleta de requisitos com o PO à entrega."
+      ],
+      "stack": [
+        "PHP",
+        "Yii2"
+      ]
+    },
+    {
+      "company": "Ti Cont.",
+      "role": "Desenvolvedor Full Stack (autônomo)",
+      "start": "2020-08",
+      "end": "2022-03",
+      "location": "",
+      "highlights_pt": [
+        "Ferramentas em Java com Spring Boot para escritórios de contabilidade.",
+        "Automação de rotinas contábeis com React + Electron.",
+        "Evolução de um SaaS em PHP/Laravel do MVP aos primeiros clientes."
+      ],
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Electron",
+        "Laravel"
+      ]
+    },
+    {
+      "company": "JJE Soluções Tecnológicas",
+      "role": "Full Stack Developer",
+      "start": "2018-11",
+      "end": "2020-08",
+      "location": "",
+      "highlights_pt": [
+        "Liderei a migração de um ERP de Java/JavaFX para Vue.js + Node.js, com integrações fiscais de NFC-e."
+      ],
+      "stack": [
+        "Vue.js",
+        "Node.js",
+        "Java",
+        "NFC-e"
+      ]
+    },
+    {
+      "company": "TV Asa Branca (afiliada Rede Globo)",
+      "role": "Estagiário de TI",
+      "start": "2017-12",
+      "end": "2018-11",
+      "location": "",
+      "highlights_pt": [
+        "Automação de processos em Java, relatórios no TOTVS e suporte."
+      ],
+      "stack": [
+        "Java",
+        "TOTVS"
+      ]
+    }
+  ],
+  "own_products": [
+    {
+      "name": "FornoGest",
+      "description_pt": "ERP para padaria e confeitaria feito sob demanda: PDV, estoque, produção, financeiro e NFC-e, com emissor fiscal próprio. Em migração para web multi-tenant.",
+      "stack": [
+        "Electron",
+        "Next.js",
+        "Prisma",
+        "PostgreSQL",
+        "PHP/NFePHP",
+        "Turborepo"
+      ]
+    },
+    {
+      "name": "Event Remir",
+      "description_pt": "Plataforma de inscrição em eventos em uso pela Igreja Remir Caruaru (igrejaremircaruaru.com.br), com pagamento online, comprovante por CPF e check-in.",
+      "stack": [
+        "Next.js",
+        "Prisma",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "Rifas",
+      "description_pt": "PWA de venda de rifas com escolha de números e painel em tempo real, feito em uma semana.",
+      "stack": [
+        "Next.js 16",
+        "Firestore",
+        "Vercel",
+        "Playwright"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "FAFICA",
+      "course": "Tecnólogo em Análise e Desenvolvimento de Sistemas",
+      "start": "2016",
+      "end": "2018"
+    }
+  ],
+  "certifications": [],
+  "languages": [
+    {
+      "language": "Português",
+      "level": "Nativo"
+    },
+    {
+      "language": "Inglês",
+      "level": "Básico (leitura técnica)"
+    }
+  ],
+  "skills_grouped": {
+    "frontend": [
+      "React",
+      "Next.js",
+      "Angular (Signals, Standalone)",
+      "TypeScript",
+      "Redux Toolkit",
+      "Zustand",
+      "NGXS",
+      "React Query",
+      "React Hook Form",
+      "Zod",
+      "Vue.js"
+    ],
+    "backend": [
+      "Node.js",
+      "NestJS",
+      "Express",
+      "TypeORM",
+      "Prisma",
+      "Go (arquitetura hexagonal)",
+      "Java (Spring Boot)",
+      "PHP",
+      "APIs REST",
+      "JWT",
+      "Keycloak",
+      "RBAC",
+      "PostgreSQL",
+      "Oracle",
+      "MongoDB",
+      "Firestore"
+    ],
+    "mobile": [
+      "PWA"
+    ],
+    "desktop": [
+      "Electron"
+    ],
+    "infra": [
+      "Docker",
+      "GitHub Actions",
+      "CircleCI",
+      "Vercel",
+      "Jest",
+      "Testing Library",
+      "Vitest",
+      "Playwright",
+      "SonarQube",
+      "ESLint"
+    ],
+    "ia": [
+      "LLMs",
+      "Agentes e tool calling (API da Anthropic)",
+      "Claude Code",
+      "Orquestração de agentes para QA e code review"
+    ]
+  }
+}

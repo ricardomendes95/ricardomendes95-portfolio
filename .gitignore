@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# kit de design: perfis do Chrome, capturas e relatórios locais
+/.taste-skill/

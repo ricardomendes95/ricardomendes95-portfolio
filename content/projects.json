@@ -1,0 +1,506 @@
+{
+  "projects": [
+    {
+      "slug": "elo",
+      "name": "Elo",
+      "repo": "elo",
+      "download_repo": "elo",
+      "kind": "desktop",
+      "featured": true,
+      "downloads": true,
+      "tagline_pt": "Acesso remoto ponto a ponto, com criptografia de ponta a ponta.",
+      "description_pt": "Ferramenta própria de acesso remoto escrita em Rust: ver a tela e controlar outra máquina, com áudio, área de transferência, chat e envio de arquivos. A conexão é P2P pelo iroh, cifrada com Noise XX, e o relay nunca vê a sessão.",
+      "highlights_pt": [
+        "Vídeo em H.264 com troca de resolução e vários monitores durante a sessão.",
+        "Aprovação de acesso, senha e 2FA por TOTP, com limite de 5 falhas em 60 segundos.",
+        "Serviço do Windows que mantém o acesso com a tela bloqueada."
+      ],
+      "stack": [
+        "Rust",
+        "iroh",
+        "Noise",
+        "H.264"
+      ],
+      "icons": [
+        "rust",
+        "windows"
+      ],
+      "command": "elo connect 482 913 207",
+      "order": 1,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "fornogest",
+      "name": "FornoGest",
+      "repo": null,
+      "download_repo": "fornogest-releases",
+      "kind": "desktop",
+      "featured": true,
+      "downloads": true,
+      "tagline_pt": "ERP para padaria e confeitaria, com PDV e NFC-e.",
+      "description_pt": "ERP feito sob demanda para padaria e confeitaria: PDV, estoque, produção, financeiro e emissão de NFC-e com emissor fiscal próprio. O app desktop se atualiza sozinho e está em migração para web multi-tenant. O código é privado; os instaladores são públicos.",
+      "highlights_pt": [
+        "PDV com estoque e ficha de produção ligados.",
+        "Emissor fiscal próprio de NFC-e em PHP com NFePHP.",
+        "Atualização automática pelo feed de releases."
+      ],
+      "stack": [
+        "Electron",
+        "Next.js",
+        "Prisma",
+        "PostgreSQL",
+        "PHP/NFePHP",
+        "Turborepo"
+      ],
+      "icons": [
+        "electron",
+        "nextjs",
+        "prisma",
+        "postgres",
+        "php"
+      ],
+      "command": "fornogest pdv --caixa 1",
+      "order": 2,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "mesa-de-audio-virtual",
+      "name": "Mesa de Áudio Virtual",
+      "repo": "mesa-de-audio-virtual",
+      "download_repo": "mesa-de-audio-virtual",
+      "kind": "desktop",
+      "featured": true,
+      "downloads": true,
+      "tagline_pt": "Mesa de som no Windows para quem atende chamadas: voz limpa no Teams, Zoom ou Meet.",
+      "description_pt": "Para quem passa o dia em chamadas de suporte e atendimento: a mesa recebe o microfone, tira o ruído de fundo com IA, iguala o volume com compressor e entrega o resultado como microfone virtual para Teams, Zoom, Meet, Discord ou softphone, enquanto você se ouve no fone. Cada microfone ou interface USB vira um canal com ganho, mute e equalizador. O motor de áudio é em Rust e a interface em Electron.",
+      "highlights_pt": [
+        "Cancelamento de ruído por IA (RNNoise) no microfone, antes de chegar à chamada.",
+        "Saída como microfone virtual para Teams, Zoom, Meet e softphone, com o driver VB-CABLE no instalador, e monitor no fone ao mesmo tempo.",
+        "Equalizador de 4 bandas, gate, compressor e limiter por canal, com gravação da saída final e cenas salvas."
+      ],
+      "stack": [
+        "Rust",
+        "Electron",
+        "TypeScript",
+        "SQLite"
+      ],
+      "icons": [
+        "rust",
+        "electron",
+        "windows"
+      ],
+      "command": "mesa --mic-virtual on --ruido ia",
+      "order": 3,
+      "screenshots": [],
+      "asset_include": "^mesa-de-audio-virtual-.*-windows-x64\\.zip$",
+      "asset_exclude": "^audio-engine-"
+    },
+    {
+      "slug": "transcritor",
+      "name": "Transcritor",
+      "repo": "transcritor",
+      "download_repo": "transcritor",
+      "kind": "desktop",
+      "featured": true,
+      "downloads": true,
+      "tagline_pt": "Transcrição de áudio e vídeo em português, rodando no próprio PC.",
+      "description_pt": "App para Windows que transcreve áudio e vídeo para texto em português do Brasil, 100% local, com faster-whisper e interface gráfica. Nenhum arquivo sai do computador.",
+      "highlights_pt": [
+        "Modelo faster-whisper rodando offline.",
+        "Interface gráfica para escolher o arquivo e salvar o texto.",
+        "Pacote portátil para Windows 64 bits."
+      ],
+      "stack": [
+        "Python",
+        "faster-whisper",
+        "FFmpeg"
+      ],
+      "icons": [
+        "python",
+        "windows"
+      ],
+      "command": "transcrever reuniao.mp4 --idioma pt",
+      "order": 4,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "caiu-ai",
+      "name": "Caiu aí?",
+      "repo": "network-connection-monitor",
+      "download_repo": "network-connection-monitor",
+      "kind": "desktop",
+      "featured": true,
+      "downloads": true,
+      "tagline_pt": "Monitor de internet que avisa quando a conexão cai e volta.",
+      "description_pt": "App desktop de barra de menus que mede a velocidade da internet em segundo plano com o Speedtest CLI da Ookla, guarda o histórico em SQLite e avisa nas quedas e retornos da conexão.",
+      "highlights_pt": [
+        "Teste silencioso em segundo plano, com botão para testar agora.",
+        "Histórico de download, upload e ping em SQLite.",
+        "Instaladores para Windows, macOS e Linux."
+      ],
+      "stack": [
+        "Electron",
+        "React",
+        "TypeScript",
+        "SQLite"
+      ],
+      "icons": [
+        "electron",
+        "react",
+        "typescript",
+        "sqlite"
+      ],
+      "command": "caiu-ai --testar-agora",
+      "order": 5,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "financas-por-voz",
+      "name": "Finanças por Voz",
+      "repo": "financas-por-voz",
+      "download_repo": "financas-por-voz",
+      "kind": "android",
+      "featured": true,
+      "downloads": true,
+      "tagline_pt": "Finanças pessoais no Android com lançamento por voz.",
+      "description_pt": "App Android nativo de finanças pessoais em que você fala o gasto em português e ele vira lançamento. Funciona offline, para uso pessoal, instalado por sideload.",
+      "highlights_pt": [
+        "Lançamento por voz em português do Brasil.",
+        "Offline primeiro: os dados ficam no aparelho.",
+        "Módulos separados de núcleo, recursos e NLU."
+      ],
+      "stack": [
+        "Kotlin",
+        "Android SDK",
+        "Gradle"
+      ],
+      "icons": [
+        "kotlin",
+        "android"
+      ],
+      "command": "\"gastei 32 reais no mercado\"",
+      "order": 6,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "rotalog",
+      "name": "RotaLog",
+      "repo": "RotaLog",
+      "download_repo": null,
+      "kind": "android",
+      "featured": true,
+      "downloads": false,
+      "tagline_pt": "Odômetro digital com GPS e relatório do trajeto.",
+      "description_pt": "Odômetro digital para Android que rastreia o trajeto por GPS em tempo real, calcula distância, velocidade e tempo em movimento e exporta o relatório como imagem.",
+      "highlights_pt": [
+        "Carro, moto, bicicleta ou a pé.",
+        "Velocidade atual, média e máxima por trajeto.",
+        "Mapa com tiles CARTO, sem chave de API pública."
+      ],
+      "stack": [
+        "React Native",
+        "Expo SDK 54",
+        "TypeScript",
+        "SQLite"
+      ],
+      "icons": [
+        "react",
+        "expo",
+        "typescript",
+        "sqlite"
+      ],
+      "command": "rotalog iniciar --modo moto",
+      "order": 7,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "ccremote",
+      "name": "ccremote",
+      "repo": "ccremote",
+      "download_repo": "ccremote",
+      "kind": "cli",
+      "featured": true,
+      "downloads": true,
+      "tagline_pt": "As sessões do Claude Code do PC espelhadas no celular.",
+      "description_pt": "Ferramenta em Go que espelha no celular, num PWA com terminal ao vivo, as sessões do Claude Code abertas no PC, juntando várias contas. O acesso passa pelo Tailscale e pede login.",
+      "highlights_pt": [
+        "Terminal ao vivo no celular com xterm.js.",
+        "Várias contas do Claude Code numa tela só.",
+        "Um binário em Go, sem dependências no servidor."
+      ],
+      "stack": [
+        "Go",
+        "WebSocket",
+        "xterm.js",
+        "PWA"
+      ],
+      "icons": [
+        "go",
+        "claude"
+      ],
+      "command": "ccr serve --addr :7681",
+      "order": 8,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "event-remir",
+      "name": "Event Remir",
+      "repo": "event-remir",
+      "download_repo": null,
+      "kind": "web",
+      "featured": false,
+      "downloads": false,
+      "tagline_pt": "Inscrições em eventos com pagamento online e check-in.",
+      "description_pt": "Plataforma de inscrição em eventos em uso pela Igreja Remir Caruaru, com pagamento online pelo Mercado Pago, comprovante por CPF, check-in e painel administrativo.",
+      "highlights_pt": [
+        "Pagamento online pelo Mercado Pago.",
+        "Comprovante consultado pelo CPF.",
+        "Painel de check-in no dia do evento."
+      ],
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "Supabase"
+      ],
+      "icons": [
+        "nextjs",
+        "prisma",
+        "supabase"
+      ],
+      "command": "",
+      "order": 9,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "featured": false,
+      "screenshots": [],
+      "asset_include": "\\.exe$",
+      "asset_exclude": null,
+      "slug": "telegram-downloader",
+      "name": "Telegram Downloader",
+      "repo": "telegram-downloader",
+      "download_repo": "telegram-downloader",
+      "kind": "desktop",
+      "downloads": true,
+      "tagline_pt": "Baixa as mídias de chats do Telegram e envia ao Google Fotos.",
+      "description_pt": "App desktop para Windows que baixa fotos e vídeos de chats do Telegram e envia ao Google Fotos, com interface em CustomTkinter. Sai como um único .exe para Windows 64 bits.",
+      "highlights_pt": [
+        "Baixa as mídias de um chat do Telegram pelo Telethon.",
+        "Envia os arquivos para o Google Fotos.",
+        "Um único .exe para Windows, gerado com PyInstaller."
+      ],
+      "stack": [
+        "Python",
+        "Telethon",
+        "CustomTkinter",
+        "Google Photos API"
+      ],
+      "icons": [
+        "python",
+        "windows"
+      ],
+      "command": "",
+      "order": 10
+    },
+    {
+      "featured": false,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null,
+      "slug": "professor-ingles",
+      "name": "Professor de Inglês",
+      "repo": "professor-ingles",
+      "download_repo": null,
+      "kind": "local",
+      "downloads": false,
+      "tagline_pt": "Aulas de inglês por voz, rodando no próprio PC.",
+      "description_pt": "Professora particular de inglês por voz que roda localmente: o Claude conduz a aula, o Whisper ouve o que você fala, o Kokoro responde em voz e a revisão espaçada acompanha o progresso. Não tem instalador porque depende de modelos de cerca de 800 MB e de login no Claude.",
+      "highlights_pt": [
+        "Conversa por voz: Whisper para ouvir e Kokoro para falar.",
+        "Aula conduzida pelo Claude Agent SDK.",
+        "Revisão espaçada do que você errou, guardada em SQLite."
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "faster-whisper",
+        "Claude Agent SDK",
+        "SQLite"
+      ],
+      "icons": [
+        "python",
+        "claude"
+      ],
+      "command": "",
+      "order": 11
+    },
+    {
+      "slug": "branch-diff-review",
+      "name": "Branch Diff Review",
+      "repo": "branch-diff-review",
+      "download_repo": "branch-diff-review",
+      "kind": "vscode",
+      "featured": false,
+      "downloads": true,
+      "tagline_pt": "A aba Files Changed do GitHub dentro do VS Code.",
+      "description_pt": "Extensão do VS Code que reproduz a aba Files Changed do GitHub no editor: árvore de arquivos da branch contra a base, diff nativo, checklist de revisão e notas locais.",
+      "highlights_pt": [
+        "Árvore de arquivos alterados contra a branch base.",
+        "Checklist de revisão que fica salvo.",
+        "Notas locais por arquivo."
+      ],
+      "stack": [
+        "JavaScript",
+        "VS Code Extension API"
+      ],
+      "icons": [
+        "visual-studio-code"
+      ],
+      "command": "",
+      "order": 12,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "sgt-app",
+      "name": "SGT",
+      "repo": "sgt-app",
+      "download_repo": null,
+      "kind": "web",
+      "featured": false,
+      "downloads": false,
+      "tagline_pt": "Gestão de transportadora entre Caruaru, Santa Cruz e Toritama.",
+      "description_pt": "Sistema web para celular que gerencia uma transportadora que opera entre Caruaru, Santa Cruz do Capibaribe e Toritama, em Pernambuco.",
+      "highlights_pt": [
+        "Feito para usar no celular.",
+        "Fotos dos volumes no Cloudinary.",
+        "Banco no Supabase."
+      ],
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Supabase"
+      ],
+      "icons": [
+        "nextjs",
+        "supabase"
+      ],
+      "command": "",
+      "order": 13,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "rifas",
+      "name": "Rifas",
+      "repo": null,
+      "download_repo": null,
+      "kind": "web",
+      "featured": false,
+      "downloads": false,
+      "tagline_pt": "PWA de rifas com escolha de números em tempo real.",
+      "description_pt": "PWA de venda de rifas com escolha de números e painel em tempo real, feito em uma semana. O código é privado.",
+      "highlights_pt": [
+        "Escolha de números com atualização em tempo real.",
+        "Instalável como PWA.",
+        "Testes de ponta a ponta com Playwright."
+      ],
+      "stack": [
+        "Next.js 16",
+        "Firestore",
+        "Vercel",
+        "Playwright"
+      ],
+      "icons": [
+        "nextjs",
+        "firebase"
+      ],
+      "command": "",
+      "order": 14,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "planning-poker",
+      "name": "Planning Poker",
+      "repo": "planning-poker",
+      "download_repo": null,
+      "kind": "web",
+      "featured": false,
+      "downloads": false,
+      "tagline_pt": "Estimativa ágil com salas, senha e votação em tempo real.",
+      "description_pt": "Planning Poker para times ágeis: salas com senha, votação em tempo real e histórico de histórias. Os participantes entram sem cadastro.",
+      "highlights_pt": [
+        "Votação em tempo real com Socket.io.",
+        "Salas protegidas por senha.",
+        "Histórico das histórias estimadas."
+      ],
+      "stack": [
+        "Next.js 16",
+        "React 19",
+        "Prisma",
+        "Socket.io"
+      ],
+      "icons": [
+        "nextjs",
+        "prisma"
+      ],
+      "command": "",
+      "order": 15,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    },
+    {
+      "slug": "teclado-hp",
+      "name": "Teclado HP",
+      "repo": "teclado-hp",
+      "download_repo": "teclado-hp",
+      "kind": "desktop",
+      "featured": false,
+      "downloads": true,
+      "tagline_pt": "Teclado virtual ABNT2 do HP G42 com as teclas Fn.",
+      "description_pt": "Teclado virtual para Windows no layout ABNT2 do HP G42, com as teclas Fn+F1 a F12 executadas pelas APIs do Windows: brilho, volume, rádio e energia.",
+      "highlights_pt": [
+        "Layout ABNT2 do notebook HP G42.",
+        "Fn+F1 a F12 pelas APIs Win32 e WinRT.",
+        "Executável único, sem instalação."
+      ],
+      "stack": [
+        "Rust",
+        "Win32",
+        "WinRT"
+      ],
+      "icons": [
+        "rust",
+        "windows"
+      ],
+      "command": "",
+      "order": 16,
+      "screenshots": [],
+      "asset_include": null,
+      "asset_exclude": null
+    }
+  ]
+}
