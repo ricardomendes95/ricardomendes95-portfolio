@@ -27,7 +27,38 @@
       ],
       "command": "elo connect 482 913 207",
       "order": 1,
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "/projetos/elo/inicio-conectar.webp",
+          "alt": "Tela inicial do Elo com o formulário para conectar a outro computador, dispositivos na rede e últimos acessos",
+          "width": 1475,
+          "height": 988
+        },
+        {
+          "src": "/projetos/elo/inicio-este-computador.webp",
+          "alt": "Cartão Este computador do Elo com ID curto, endereço completo e acesso não supervisionado",
+          "width": 1475,
+          "height": 988
+        },
+        {
+          "src": "/projetos/elo/configuracoes-seguranca.webp",
+          "alt": "Configurações de segurança do Elo: acesso não supervisionado, senha, aprovação, 2FA e controle de mouse e teclado",
+          "width": 1475,
+          "height": 988
+        },
+        {
+          "src": "/projetos/elo/configuracoes-conexao.webp",
+          "alt": "Configurações de conexão do Elo: P2P automático, ID curto, privacidade e rede local",
+          "width": 1475,
+          "height": 988
+        },
+        {
+          "src": "/projetos/elo/manual.webp",
+          "alt": "Manual embutido no Elo explicando os papéis de host e controlador",
+          "width": 1475,
+          "height": 988
+        }
+      ],
       "asset_include": null,
       "asset_exclude": null
     },
