@@ -2,6 +2,7 @@ import Link from "next/link";
 import { formatDate, type Project } from "@/lib/content";
 import { PLATFORM_ICON, formatSize, releasesPage, type Release } from "@/lib/releases";
 import { Icon } from "./icon";
+import { Logo } from "./logo";
 
 /** Uma linha por app: nome, versão e um botão por instalador, agrupado por plataforma. */
 export function DownloadRow({ project, release, linkName = true }: { project: Project; release: Release | null; linkName?: boolean }) {
@@ -11,7 +12,8 @@ export function DownloadRow({ project, release, linkName = true }: { project: Pr
     <li className="dl-row">
       <div className="dl-row__app">
         <span className="dl-row__icons">
-          {project.icons.slice(0, 1).map((i) => (
+          {project.logo ? <Logo project={project} size={32} /> : null}
+          {project.logo ? null : project.icons.slice(0, 1).map((i) => (
             <span className="ic-tile ic-tile--32" key={i}>
               <Icon name={i} size={20} label="" />
             </span>

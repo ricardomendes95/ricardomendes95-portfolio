@@ -5,6 +5,7 @@ import { KIND_LABEL, SITE_URL, getProject, profile, projects, repoUrl } from "@/
 import { PLATFORM_LABEL, getLatestRelease } from "@/lib/releases";
 import { Arrow, Footer, JsonLd, Nav } from "@/components/chrome";
 import { Icon } from "@/components/icon";
+import { Logo } from "@/components/logo";
 import { Term } from "@/components/term";
 import { DownloadRow } from "@/components/downloads";
 import { ShotGallery } from "@/components/shots";
@@ -74,6 +75,7 @@ export default async function ProjectPage({ params }: Props) {
         ...app,
         "@id": `${url}#app`,
         name: p.name,
+        ...(p.logo ? { image: `${SITE_URL}${p.logo.src}` } : {}),
         description: p.description_pt,
         url,
         inLanguage: "pt-BR",
@@ -86,6 +88,7 @@ export default async function ProjectPage({ params }: Props) {
               "@type": "SoftwareSourceCode",
               "@id": `${url}#code`,
               name: p.name,
+              ...(p.logo ? { image: `${SITE_URL}${p.logo.src}` } : {}),
               codeRepository: repoUrl(p.repo),
               programmingLanguage: p.stack,
               author: { "@id": `${SITE_URL}/#person` },
@@ -124,7 +127,10 @@ export default async function ProjectPage({ params }: Props) {
                     <li aria-current="page">{p.name}</li>
                   </ol>
                 </nav>
-                <h1 id="hero-h">{p.name}</h1>
+                <h1 id="hero-h" className="proj-h1">
+                  <Logo project={p} size={56} priority />
+                  {p.name}
+                </h1>
                 <p className="t-lead">{p.tagline_pt}</p>
                 <div className="btn-row">
                   {p.downloads ? (

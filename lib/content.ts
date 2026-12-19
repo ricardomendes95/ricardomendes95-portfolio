@@ -32,6 +32,8 @@ export type ProjectKind = "desktop" | "android" | "web" | "local" | "cli" | "vsc
 
 export type Screenshot = { src: string; alt: string; width: number; height: number };
 
+export type Logo = { src: string; width: number; height: number };
+
 export type Project = {
   slug: string;
   name: string;
@@ -48,6 +50,8 @@ export type Project = {
   order: number;
   downloads: boolean;
   screenshots: Screenshot[];
+  /** Logo oficial do app (null/ausente = o app não tem logo própria). */
+  logo?: Logo;
   /** Regex: só os assets que casarem entram (null = todos). */
   asset_include: string | null;
   /** Regex: assets internos que não aparecem (ex.: audio-engine-*.exe). */

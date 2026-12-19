@@ -266,3 +266,10 @@ h1, h2 { text-wrap: balance; }
     & :is(.hero__art, .hero-visual) { animation: hero-settle 900ms var(--m-ease-enter) backwards; }
   }
 }
+
+/* Logo oficial dos apps */
+.proj-logo { flex: none; object-fit: contain; border-radius: var(--r-md); }
+.proj-card__name { display: inline-flex; align-items: center; gap: var(--s-3); min-width: 0; }
+.proj-h1 { display: flex; align-items: center; gap: var(--s-4); }
+.proj-h1 .proj-logo { border-radius: var(--r-lg); }
+.dl-row__icons .proj-logo { border-radius: var(--r-sm); }

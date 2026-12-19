@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Logo } from "@/components/logo";
 import {
   KIND_LABEL,
   SITE_URL,
@@ -324,9 +325,13 @@ export default async function Home() {
                 {otherProjects.map((p) => (
                   <li key={p.slug}>
                     <Link className="others__row" href={`/projetos/${p.slug}`}>
-                      <span className="ic-tile ic-tile--40">
-                        <Icon name={p.icons[0]} size={24} label="" />
-                      </span>
+                      {p.logo ? (
+                        <Logo project={p} size={40} />
+                      ) : (
+                        <span className="ic-tile ic-tile--40">
+                          <Icon name={p.icons[0]} size={24} label="" />
+                        </span>
+                      )}
                       <span className="others__text">
                         <b>{p.name}</b>
                         <span>{p.tagline_pt}</span>
@@ -425,7 +430,10 @@ function ProjectCard({ project: p }: { project: Project }) {
         )}
       </div>
       <h3 className="t-card proj-card__title">
-        <span>{p.name}</span>
+        <span className="proj-card__name">
+          <Logo project={p} size={40} />
+          {p.name}
+        </span>
         <span className="proj-card__icons">
           {p.icons.slice(0, 2).map((i) => (
             <Icon key={i} name={i} size={20} />

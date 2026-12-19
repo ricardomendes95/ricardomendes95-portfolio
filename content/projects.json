@@ -60,7 +60,12 @@
         }
       ],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/elo/logo.svg",
+        "width": 108,
+        "height": 108
+      }
     },
     {
       "slug": "fornogest",
@@ -127,7 +132,12 @@
         }
       ],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/fornogest/logo.webp",
+        "width": 256,
+        "height": 256
+      }
     },
     {
       "slug": "diagnostico-pc",
@@ -187,7 +197,12 @@
         }
       ],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/diagnostico-pc/logo.webp",
+        "width": 256,
+        "height": 256
+      }
     },
     {
       "slug": "mesa-de-audio-virtual",
@@ -232,7 +247,12 @@
         }
       ],
       "asset_include": "^mesa-de-audio-virtual-.*-windows-x64\\.zip$",
-      "asset_exclude": "^audio-engine-"
+      "asset_exclude": "^audio-engine-",
+      "logo": {
+        "src": "/projetos/mesa-de-audio-virtual/logo.webp",
+        "width": 256,
+        "height": 256
+      }
     },
     {
       "slug": "transcritor",
@@ -269,7 +289,12 @@
         }
       ],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/transcritor/logo.webp",
+        "width": 256,
+        "height": 256
+      }
     },
     {
       "slug": "caiu-ai",
@@ -315,7 +340,12 @@
         }
       ],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/caiu-ai/logo.webp",
+        "width": 256,
+        "height": 256
+      }
     },
     {
       "slug": "financas-por-voz",
@@ -358,7 +388,12 @@
         }
       ],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/financas-por-voz/logo.svg",
+        "width": 108,
+        "height": 108
+      }
     },
     {
       "slug": "rotalog",
@@ -391,7 +426,12 @@
       "order": 8,
       "screenshots": [],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/rotalog/logo.webp",
+        "width": 256,
+        "height": 256
+      }
     },
     {
       "slug": "ccremote",
@@ -422,7 +462,12 @@
       "order": 9,
       "screenshots": [],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/ccremote/logo.webp",
+        "width": 256,
+        "height": 256
+      }
     },
     {
       "slug": "event-remir",
@@ -485,7 +530,12 @@
         }
       ],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/event-remir/logo.webp",
+        "width": 180,
+        "height": 135
+      }
     },
     {
       "featured": false,
@@ -523,7 +573,12 @@
         "windows"
       ],
       "command": "",
-      "order": 11
+      "order": 11,
+      "logo": {
+        "src": "/projetos/telegram-downloader/logo.webp",
+        "width": 256,
+        "height": 256
+      }
     },
     {
       "featured": false,
@@ -658,7 +713,12 @@
         }
       ],
       "asset_include": null,
-      "asset_exclude": null
+      "asset_exclude": null,
+      "logo": {
+        "src": "/projetos/rifas/logo.svg",
+        "width": 108,
+        "height": 108
+      }
     },
     {
       "slug": "planning-poker",
